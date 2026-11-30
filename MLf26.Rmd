@@ -274,9 +274,9 @@ $~$
 x = data.frame(Date = c("T 12/1", "Th 12/3"), 
                Lecture = c(" ",
                            "Transformers and Language Models"),
-               Lab = c("Lab 12 - Transfer Learning",
-                       "Lab 13 (time-permitting, optional)"),
-               Resources = c(" ", " "))
+               Lab = c("[Lab 12 - Transfer Learning](ml26/Lab_12_F26.html)",
+                       " "),
+               Resources = c(" ", "[Discussion paper #5](https://s10251.pcdn.co/pdf/2021-bender-parrots.pdf)"))
 knitr::kable(x, format = "html") %>%
   kable_styling(bootstrap_options = c("hover"))
 ```
