@@ -7841,7 +7841,7 @@ a.anchor-link {
 <p>Perhaps surprisingly, this is all that's necessary to implement the feature extraction approach and we're ready to try out our model.</p>
 <p><strong>Question #2</strong>:</p>
 <ul>
-<li><strong>Part A</strong> - Suppose choose to modify the "classifier" block of EfficientNet (the classification head) to adapt to the number of classes in the Fashion MNIST data. How many parameters will be involved in this layer after the change? Using the feature extraction approach, roughly what percentage of the model's original parameters will be used in gradient descent updates if only the classification head is unfrozen.</li>
+<li><strong>Part A</strong> - After we modify the "classifier" block of EfficientNet (the classification head) to adapt to the number of classes in the Fashion MNIST data how many trainable parameters will be involved in the classification head? Using the feature extraction approach, roughly what percentage of the model's original parameters will be used in gradient descent updates if only the classification head is unfrozen.</li>
 <li><strong>Part B</strong> - Notice that we didn't do anything with the "avgpool" portion of the model. Why didn't we need to set <code>requires_grad</code> to <code>False</code> for this portion of the model? Briefly explain.</li>
 </ul>
 </div>
