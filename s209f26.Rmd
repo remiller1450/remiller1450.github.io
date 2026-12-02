@@ -307,10 +307,10 @@ $~$
 ```{r, echo = FALSE, message = FALSE, warning = FALSE, eval = TRUE}
 x = data.frame(Date = c("Mon 11/30", "Wed 12/2", "Fri 12/4"), 
                Lecture = c("[Chi-squared Tests (part 1 - goodness of fit)](s209f26/chi_sq.pdf)", 
-                           "Chi-squared Tests (part 2 - independence)",
+                           "[Chi-squared Tests (part 2 - independence)](s209f26/chi_sq2.pdf)",
                            " "),
                Lab = c(" ",
-                       "Lab 16 - Chi-squared Tests",
+                       "[Lab 16 - Chi-squared Tests](s209f26/chi.html)",
                        "Finish/discuss Lab 16"),
                Resources = c(" ", " ", " "))
 knitr::kable(x, format = "html") %>%
@@ -319,6 +319,7 @@ knitr::kable(x, format = "html") %>%
 
 - [Homework 9](s209f26/hw9.html) is due Friday 12/4
 - Lab 16 is due Friday 12/4
+- [Exam 3 Study Guide](s209f26/exam3_study_guide.pdf)
 
 $~$
 
