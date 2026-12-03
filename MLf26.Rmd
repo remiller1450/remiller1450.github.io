@@ -273,7 +273,7 @@ $~$
 ```{r, echo = FALSE, message = FALSE, warning = FALSE}
 x = data.frame(Date = c("T 12/1", "Th 12/3"), 
                Lecture = c(" ",
-                           "Transformers and Language Models"),
+                           "[Transformers and Language Models](ml26/lang_mods.pdf)"),
                Lab = c("[Lab 12 - Transfer Learning](ml26/Lab_12_F26.html)",
                        " "),
                Resources = c(" ", "[Discussion paper #5](https://s10251.pcdn.co/pdf/2021-bender-parrots.pdf)"))
@@ -283,6 +283,7 @@ knitr::kable(x, format = "html") %>%
 
 - Paper discussion #5
     - On the Dangers of Stochastic Parrots:Can Language Models Be Too Big? by Bender, Gebru, McMillan-Major, and Shmitchell (2021)
+- Questions 1-3 from Lab 12 are due Friday 12/4
 
 #### Week 14 - Projects
 
